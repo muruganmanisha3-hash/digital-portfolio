@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Digital Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, I'm <span>manisha</span></h1>
+    <p>Web Developer | Designer | Problem Solver</p>
+    <a href="#projects" class="btn">See My Work</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate web developer with experience in creating responsive and
+      user-friendly websites. I love turning ideas into reality using code.
+    </p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Project One</h3>
+        <p>A cool project about something interesting.</p>
+        <a href="#" target="_blank">View Details</a>
+      </div>
+      <div class="project-card">
+        <h3>Project Two</h3>
+        <p>An awesome app that solves problems.</p>
+        <a href="#" target="_blank">View Details</a>
+      </div>
+      <div class="project-card">
+        <h3>Project Three</h3>
+        <p>A website that showcases creativity.</p>
+        <a href="#" target="_blank">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <div id="formMessage"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
